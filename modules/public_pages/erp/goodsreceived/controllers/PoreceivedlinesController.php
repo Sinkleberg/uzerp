@@ -890,6 +890,7 @@ class PoreceivedlinesController extends printController
 			$sh->setLimit('');
 			
 			$sh->addConstraint(new Constraint('status', 'in', "('A','P')"));
+			$sh->addConstraint(new Constraint('type', '=', 'O'));
 			
 			if ($s_data['plmaster_id']>0)
 			{
